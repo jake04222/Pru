@@ -9,4 +9,5 @@ Selia_v5.py ( Funciona la secuencia de la maquina con las llantas ZLETCH (hex) y
 sp.py (funcionamiento de Selia_v5.py con teclas de la terminal y no pulsadores)
 
 Selia_v6.py ( Se agrega funcionamiento de baja del actuador, se corrigen errores de la version 5.0 como son los tiempos de espera de los pulsadores)
+
 Selia_v7 a la 10 (se corrige errores de arranque y avance de la maquina en la V10, y la lectura de los pulsadores tiene un lapso de 2 seg para asegurar que si se estan prendiendo)
