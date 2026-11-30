@@ -1,4 +1,4 @@
-Los programas estas enfocados en mover la maquina de selia con llantas ZLETCH 10", y un servodrive ESTUN por ASCII
+Los programas estas enfocados en mover la maquina de selia con llantas ZLETCH 10" por Modbus RTU, y un servodrive ESTUN por ASCII
 
 Selia_v3.py ( las llantas solo avanzan 10 cm, se activa desde la terminal)
 
